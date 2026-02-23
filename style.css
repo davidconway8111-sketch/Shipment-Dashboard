@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #222;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 700px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #1e73be;
+    margin-bottom: 25px;
+}
+
+.shipments {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.shipment-card {
+    padding: 20px;
+    border-radius: 12px;
+    background: #e0f7fa;
+    position: relative;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 20px;
+    background: #cfd8dc;
+    border-radius: 10px;
+    margin: 10px 0;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: #1e73be;
+    border-radius: 10px;
+    transition: width 1s ease-in-out;
+}
+
+.update-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 8px;
+    background: #1e73be;
+    color: white;
+    cursor: pointer;
+}
+
+.update-btn:hover {
+    background: #0d47a1;
+}
+
+.footer a {
+    color: #fbb034;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
